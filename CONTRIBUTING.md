@@ -24,3 +24,5 @@
  - For development, build the `./Sortable.js` file using the command `npm run build:umd:watch`
  - To build everything and minify it, run `npm run build`
  - Do not commit the resulting builds in any pull request – they will be generated at release
+
+# updated 2022-07-12T13:40:04
